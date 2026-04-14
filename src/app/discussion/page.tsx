@@ -31,7 +31,7 @@ export default function DiscussionPage() {
 
   // 滚动到最新消息
   useEffect(() => {
-    if (currentSession?.messages.length > 0) {
+    if ((currentSession?.messages?.length ?? 0) > 0) {
       messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
     }
   }, [currentSession?.messages]);

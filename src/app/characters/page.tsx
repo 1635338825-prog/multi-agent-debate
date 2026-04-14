@@ -69,7 +69,7 @@ export default function CharactersPage() {
         {showForm && (
           <div className="mb-8">
             <CharacterForm
-              character={editingCharacter}
+              character={editingCharacter ?? undefined}
               onSubmit={editingCharacter ? handleUpdate : handleCreate}
               onCancel={handleCancel}
             />
